@@ -1,3 +1,3 @@
 # Internet-Speed-Tester
 
-Group Project Shared between Alex and David
+Group Project shared between Alex and David
