@@ -1,3 +1,3 @@
-# Internet-Speed
+# Internet-Speed-Tester
 
-I am so confused
+Group Project Shared between Alex and David
