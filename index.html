@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turtle Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="network.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Turtle Solutions</strong>
+    <details>
+      <summary>Menu</summary>
+      <nav aria-label="Page sections">
+        <a href="#tester">Speed test</a>
+        <a href="#guide">Speed guide</a>
+        <a href="#history">Test history</a>
+      </nav>
+    </details>
+  </header>
+  <main>
+    <section id="tester">
+      <h1>Internet speed test</h1>
+      <p>Check your connection in about 20 seconds. Testing uses internet data.</p>
+      <div class="metrics">
+        <div>Download<strong id="download">—</strong>Mbps</div>
+        <div>Upload<strong id="upload">—</strong>Mbps</div>
+        <div>Ping<strong id="ping">—</strong>ms</div>
+      </div>
+      <button id="testButton" type="button">Test</button>
+      <p id="status" role="status">Ready to test.</p>
+    </section>
+    <section id="guide">
+      <h2>Download speed guide</h2>
+      <p>Estimated time to download a 100 MB file at a steady speed.</p>
+      <table>
+        <thead><tr><th>Download speed</th><th>Time</th></tr></thead>
+        <tbody>
+          <tr><td>10 Mbps</td><td>80 seconds</td></tr>
+          <tr><td>50 Mbps</td><td>16 seconds</td></tr>
+          <tr><td>100 Mbps</td><td>8 seconds</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="history">
+      <h2>Test history</h2>
+      <p>Your last five completed tests in this browser.</p>
+      <table>
+        <thead><tr><th>Date / time</th><th>Download (Mbps)</th><th>Upload (Mbps)</th><th>Ping (ms)</th></tr></thead>
+        <tbody id="historyRows"></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
