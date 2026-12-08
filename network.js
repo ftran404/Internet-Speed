@@ -129,7 +129,7 @@ async function parallelTest(type, url, testSignal, durationMs = 10000){
   const calc = totalBytes*8/1000000/seconds;
 
   // additional math to convert to two decimals
-  const mbps = calc - calc % 1 + Math.floor(calc % 1 * 100) / 100;
+  const mbps = Math.floor(calc * 100)/100;
   return mbps;
 }
 
@@ -198,7 +198,7 @@ if (button) {
           const latency = await ping(pingURL, signal);
           clearTimeout(pingTimer);
           if (signal.aborted) throw new DOMException("Aborted", "AbortError");
-          document.getElementById("ping").textContent = latency + 'ms';
+          document.getElementById("ping").textContent = latency;
 
           if (statusLine) statusLine.textContent = "Measuring download speed…";
           const down = await parallelTest(download, downloadURL, signal);
