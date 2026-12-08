@@ -235,4 +235,4 @@ if (button) {
   });
 }
 
-export{ ping, download, upload, parallelTest };
+//export{ ping, download, upload, parallelTest };
